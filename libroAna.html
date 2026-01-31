@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .libro-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;}
+        .btn-volver {
+            display: inline-block;
+            margin-bottom: 25px;
+            padding: 8px 18px;
+            background: #5b47ff;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: .2s;}
+        .btn-volver:hover {
+            background: #4735d6;}
+        .libro-info {
+            display: flex;
+            gap: 25px;}
+        .libro-info img {
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);}
+         .texto-info {
+            flex: 1;
+            min-width: 250px;
+  font-family:Georgia;
+        }
+        .texto-info h1 {
+            margin-bottom: 5px;
+            font-size: 30px;
+  font-family:Georgia;}
+        .texto-info p {
+            font-size: 16px;
+            line-height: 1.6;}
+        .contenido-libro {
+            margin-top: 40px;
+            padding: 20px;
+            background: #fafafa;
+            border-radius: 12px;
+            line-height: 1.8;
+            text-align: justify;
+  font-family:Georgia;
+}
+        .contenido-libro h2 {
+            margin-bottom: 15px;
+  font-family:Georgia;
+        }
+    </style>
+</head>
+<body>
+<header class="navbar" id="Arriba">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <img src="https://png.pngtree.com/template/20190316/ourmid/pngtree-books-logo-image_80041.jpg" alt="Logo">
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">INICIO</a>
+            <a href="catalogo.html">CATÁLOGO DE LIBROS</a>
+        </nav>
+    </div>
+</header>
+<section class="libro-container">
+    <div class="libro-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBDIsjSb8qI3SEBQzXi5QWCGRTOgKpZty0WQ&s" alt="Ana">
+        <div class="texto-info">
+            <h1>El Diario de Ana Frank</h1>
+            <p><strong>Autor:</strong>Ana Frank</p>
+            <p><strong>Categoría:</strong> Autobiografia</p>
+            <p align="justify"><strong>Descripción:</strong> Escrito entre junio de 1942 y agosto de 1944, este diario íntimo relata la vida de Ana Frank, una niña judía de trece años que, junto a su familia y otros conocidos, se ve obligada a esconderse en una "Anexo secreto" en Ámsterdam para escapar de la persecución nazi. A través de sus páginas, Ana documenta no solo el miedo y las privaciones de la guerra, sino también sus reflexiones profundas sobre la naturaleza humana, el amor y su crecimiento personal. Se ha convertido en uno de los testimonios más poderosos y leídos del mundo sobre el Holocausto.</p>
+        </div>
+    </div>
+    <br>
+    <br>
+     <a href="https://www.secst.cl/upfiles/documentos/29082016_1042am_57c465f3719b0.pdf" class="btn-volver"> Leer libro completo</a>
+</section>
+</body>
+</html>

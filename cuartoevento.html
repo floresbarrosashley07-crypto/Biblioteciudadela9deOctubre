@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Evento </title>
+    <link rel="stylesheet" href="estilos.css">
+<style>
+        body {
+            font-family: Georgia, 'Segoe UI', Arial, sans-serif;
+            background-color: #f6f8fb;
+            margin: 0;
+            padding: 0 ;}
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);}
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 10px; }
+        h2 {
+            color: #34495e;
+            border-left: 5px solid #4c63af;
+            padding-left: 10px;
+            margin-top: 30px;}
+        p {
+            color: #555;
+            text-align: justify;}
+        .info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+            background-color: #f1f5f9;
+            padding: 15px;
+            border-radius: 8px;}
+        .info div {
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            font-weight: bold;
+            color: #333;}
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px; }
+        thead {
+            background-color: #4c66af;
+            color: #ffffff;}
+        th, td {
+            padding: 12px;
+            text-align: center; }
+        tbody tr:nth-child(even) {
+            background-color: #f9f9f9;}
+        tbody tr:hover {
+            background-color: #fdecea;}
+    </style>
+</head>
+<body>
+<section class="evento-detalle-container">
+    <a href="eventos.html" class="btn-volver"> ← Regresar</a>
+    <div class="container">
+        <h1>Dinámicas en Grupo</h1>
+        <h2>Descripción de la Actividad</h2>
+        <p>Este espacio de dinámicas en grupo está diseñado para fortalecer la convivencia,
+            el trabajo en equipo y la comunicación entre los participantes, a través de
+            actividades recreativas, cooperativas y reflexivas.</p>
+        <p> Mediante juegos dirigidos y dinámicas participativas, se promoverán valores
+            como el respeto, la empatía, la colaboración y la integración, en un ambiente
+            seguro, inclusivo y motivador.</p>
+        <h2>Información General</h2>
+        <div class="info">
+            <div> Lugar: Ciudadela 9 de Octubre</div>
+            <div> Fecha: 5 de marzo de 2025</div>
+            <div> Horario: 10:00 a.m. – 4:00 p.m.</div>
+            <div> Dirigido a: Niños y niñas</div>
+        </div>
+        <h2>Cronograma de Actividades</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Hora</th>
+                    <th>Actividad</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>10:00 – 10:20</td>
+                    <td>Bienvenida y explicación de las dinámicas</td>
+                </tr>
+                <tr>
+                    <td>10:20 – 11:00</td>
+                    <td>Dinámica de integración y rompehielo</td>
+                </tr>
+                <tr>
+                    <td>11:00 – 12:00</td>
+                    <td>Juegos cooperativos y trabajo en equipo</td>
+                </tr>
+                <tr>
+                    <td>12:00 – 12:30</td>
+                    <td>Dinámica de confianza y comunicación</td>
+                </tr>
+                <tr>
+                    <td>12:30 – 1:30</td>
+                    <td>Receso</td>
+                </tr>
+                <tr>
+                    <td>1:30 – 2:30</td>
+                    <td>Actividades lúdicas de liderazgo y creatividad</td>
+                </tr>
+                <tr>
+                    <td>2:30 – 3:30</td>
+                    <td>Dinámica grupal de reflexión y participación</td>
+                </tr>
+                <tr>
+                    <td>3:30 – 4:00</td>
+                    <td>Cierre de actividades y despedida</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+</body>
+</html>

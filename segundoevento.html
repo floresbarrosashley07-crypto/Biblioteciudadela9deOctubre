@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Evento</title>
+    <link rel="stylesheet" href="estilos.css">
+<style>
+        body {
+            font-family: Georgia, 'Segoe UI', Arial, sans-serif;
+            background-color: #f6f8fb;
+            margin: 0;
+            padding: 0 ;}
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);}
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 10px; }
+        h2 {
+            color: #34495e;
+            border-left: 5px solid #4c63af;
+            padding-left: 10px;
+            margin-top: 30px;}
+        p {
+            color: #555;
+            text-align: justify;}
+        .info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+            background-color: #f1f5f9;
+            padding: 15px;
+            border-radius: 8px;}
+        .info div {
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            font-weight: bold;
+            color: #333;}
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px; }
+        thead {
+            background-color: #4c66af;
+            color: #ffffff;}
+        th, td {
+            padding: 12px;
+            text-align: center; }
+        tbody tr:nth-child(even) {
+            background-color: #f9f9f9;}
+        tbody tr:hover {
+            background-color: #fdecea;}
+    </style>
+</head>
+<body>
+<section class="evento-detalle-container">
+    <a href="eventos.html" class="btn-volver"> ← Regresar </a>
+    <div class="container">
+        <h1>Taller de Dibujo y Pintura</h1>
+        <h2>Descripción del Taller</h2>
+        <p>Este taller de dibujo y pintura está diseñado para estimular la creatividad,
+            la imaginación y la expresión artística en niños y niñas. A través de técnicas
+            básicas de dibujo y pintura, los participantes explorarán formas, colores y
+            texturas de manera divertida y guiada.</p>
+        <p> Mediante actividades prácticas y dinámicas, los niños desarrollarán habilidades
+            motrices, confianza en su creatividad y gusto por el arte, en un ambiente seguro,
+            participativo y motivador.</p>
+        <h2>Información General</h2>
+        <div class="info">
+            <div> Lugar: Ciudadela 9 de Octubre</div>
+            <div> Fecha: 19 de febrero de 2025</div>
+            <div> Horario: 12:00 p.m. – 3:00 p.m.</div>
+            <div> Dirigido a: Niños y niñas</div>
+        </div>
+        <h2>Cronograma de Actividades</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Hora</th>
+                    <th>Actividad</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>12:00 – 12:15</td>
+                    <td>Bienvenida y presentación del taller</td>
+                </tr>
+                <tr>
+                    <td>12:15 – 12:35</td>
+                    <td>Dinámica creativa de motivación artística</td>
+                </tr>
+                <tr>
+                    <td>12:35 – 1:15</td>
+                    <td>Introducción al dibujo (formas, líneas y bocetos)</td>
+                </tr>
+                <tr>
+                    <td>1:15 – 2:00</td>
+                    <td>Actividad práctica de pintura con materiales guiados</td>
+                </tr>
+                <tr>
+                    <td>2:00 – 2:30</td>
+                    <td>Trabajo libre creativo y acompañamiento</td>
+                </tr>
+                <tr>
+                    <td>2:30 – 2:50</td>
+                    <td>Exposición de trabajos y retroalimentación</td>
+                </tr>
+                <tr>
+                    <td>2:50 – 3:00</td>
+                    <td>Cierre del taller y despedida</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+</body>
+</html>

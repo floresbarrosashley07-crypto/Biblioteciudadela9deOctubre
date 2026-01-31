@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Evento</title>
+    <link rel="stylesheet" href="estilos.css">
+<style>
+        body {
+            font-family: Georgia, 'Segoe UI', Arial, sans-serif;
+            background-color: #f6f8fb;
+            margin: 0;
+            padding: 0 ;}
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);}
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 10px; }
+        h2 {
+            color: #34495e;
+            border-left: 5px solid #4c63af;
+            padding-left: 10px;
+            margin-top: 30px;}
+        p {
+            color: #555;
+            text-align: justify;}
+        .info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+            background-color: #f1f5f9;
+            padding: 15px;
+            border-radius: 8px;}
+        .info div {
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            font-weight: bold;
+            color: #333;}
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px; }
+        thead {
+            background-color: #4c66af;
+            color: #ffffff;}
+        th, td {
+            padding: 12px;
+            text-align: center; }
+        tbody tr:nth-child(even) {
+            background-color: #f9f9f9;}
+        tbody tr:hover {
+            background-color: #fdecea;}
+    </style>
+</head>
+<body>
+<section class="evento-detalle-container">
+    <a href="eventos.html" class="btn-volver"> ← Regresar</a>
+<div class="container">
+        <h1>Bingo Solidario</h1>
+        <h2>Descripción de la Actividad</h2>
+        <p>El Bingo Social es una actividad comunitaria orientada a fortalecer la unión,
+            la participación y la solidaridad entre los vecinos, mediante un espacio recreativo
+            y de convivencia familiar. </p>
+        <p>A través del bingo y otras actividades complementarias, se busca recaudar apoyo
+            solidario para causas comunitarias, fomentando valores como la cooperación,
+            la empatía y el trabajo conjunto.</p>
+        <h2>Información General</h2>
+        <div class="info">
+            <div> Lugar: Ciudadela Nueva de Octubre</div>
+            <div> Fecha: 20 de marzo de 2025</div>
+            <div> Horario: 9:00 a.m. – 4:00 p.m.</div>
+            <div> Dirigido a: Comunidad en general</div>
+        </div>
+        <h2>Cronograma de Actividades</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Hora</th>
+                    <th>Actividad</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>9:00 – 9:30</td>
+                    <td>Bienvenida y organización del evento</td>
+                </tr>
+                <tr>
+                    <td>9:30 – 11:00</td>
+                    <td>Inicio del Bingo Solidario – Primera ronda</td>
+                </tr>
+                <tr>
+                    <td>11:00 – 11:30</td>
+                    <td>Receso y venta de refrigerios</td>
+                </tr>
+                <tr>
+                    <td>11:30 – 1:00</td>
+                    <td>Segunda ronda de bingo y premios</td>
+                </tr>
+                <tr>
+                    <td>1:00 – 2:00</td>
+                    <td>Receso general</td>
+                </tr>
+                <tr>
+                    <td>2:00 – 3:30</td>
+                    <td>Tercera ronda de bingo y actividades recreativas</td>
+                </tr>
+                <tr>
+                    <td>3:30 – 4:00</td>
+                    <td>Cierre del evento y agradecimientos</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+</body>
+</html>

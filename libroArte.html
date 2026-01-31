@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Arte de aprender</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .libro-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;}
+        .btn-volver {
+            display: inline-block;
+            margin-bottom: 25px;
+            padding: 8px 18px;
+            background: #5b47ff;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: .2s;}
+        .btn-volver:hover {
+            background: #4735d6;}
+        .libro-info {
+            display: flex;
+            gap: 25px;}
+        .libro-info img {
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);}
+         .texto-info {
+            flex: 1;
+            min-width: 250px;
+  font-family:Georgia;
+        }
+        .texto-info h1 {
+            margin-bottom: 5px;
+            font-size: 30px;
+  font-family:Georgia;}
+        .texto-info p {
+            font-size: 16px;
+            line-height: 1.6;}
+        .contenido-libro {
+            margin-top: 40px;
+            padding: 20px;
+            background: #fafafa;
+            border-radius: 12px;
+            line-height: 1.8;
+            text-align: justify;
+  font-family:Georgia;
+}
+        .contenido-libro h2 {
+            margin-bottom: 15px;
+  font-family:Georgia;
+        }
+    </style>
+</head>
+<body>
+<header class="navbar" id="Arriba">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <img src="https://png.pngtree.com/template/20190316/ourmid/pngtree-books-logo-image_80041.jpg" alt="Logo">
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">INICIO</a>
+            <a href="catalogo.html">CATÁLOGO DE LIBROS</a>
+    </div>
+</header>
+<section class="libro-container">
+    <div class="libro-info">
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhUSEhMVFRUXFxgXFhcYFhYXFxcXFxYWGBoXFhUZHSggGBolHRgYITEiJSkrLi4uHR8zODMtNygtLisBCgoKDg0OGxAQGy0lHyUtLS0tLS0tLS0tLS0tLS0tLS0tLS0vLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIASEArwMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAABAAIDBAUHBgj/xABDEAABAwIEAwYCBwQJBAMAAAABAAIRAyEEEjFBIlFhBQYTMnGRgaEHFEKxwdHwI1Ri4RUXM1JygpKT8UNTorIkc8L/xAAaAQADAQEBAQAAAAAAAAAAAAAAAQIDBAUG/8QALBEAAgIBAwIFAwUBAQAAAAAAAAECESEDEjEEURMUIkGRFWFxBTKBofDxsf/aAAwDAQACEQMRAD8A8HVoUyHeYATGa5kg3gOsLBVcG9zHZrxvF559NPdXMRUOZ2w2uSecmVQq1MoAGhH3dd4krijbwc9ixtRhAAF7x6ciqbPVI3QYbFsa77rVKlRolg9T3YxsDIdQvYUjIsuWYPEFjuS972F2gHgdLLJqpGkXZtYbBuqPDGiXHb756LzHerukcLihnc0sqcUiRDiCSI5SDddD7pvAxA/ia5vxsf8A8qp9LGHgUKskSXUncjIzD7is5tp4FqL02jm78MCG3uGi2URESeLU/Hmk18RnZOWc3obzrpCho1crzxEuJAbc2gX6xqp6gcDFpde97zMAxpfdZO/c4nb5IxSDYNN2Zn2miZIIBuOh06qfCvOHzMcMzXDibzadDN9QQYUVCsajncEFuwGrZvAGus2VrEOpuhuVzTpJAkwcwEGMsGfglJ+zBt+5Wp1ASWsBNgMp1gGZjew+5Gg0SJkHNAM6SQYA21VevwyGgfo2F/irXZoNQ5vKR7HQQfhBB5hNrFiPffR00F1dzQAPEcLbwYnpouh0lzj6MQRSMmTndf0cR+C6TTCS5PR08RIMdVytJ5An267LifbOPqYirUew5WuOY3J2gGdxAMfzXR/pC7SNLDODTlc8hgM3Em59pXJ61Ey1znZXSQACSZzGLNiyhK5WYdTLNFNznBzgDDoM8zB3/RUuCrEHYdADvaehunVWSSXt+ybiZMiL8hsjTwz7Fxyt00gan8L/APC2bVHPeBlSsGxBMNieZdvI5KYNY4AudE3gCek6wN1Fj2gw6LQNL3zHb0UTK7DEWIEQb9b+5U1jAexUxNbNmNmg8veAPxVN4IH8JvOvoSi7lrZMfzmI5dF2qNG9AdTPFOoj3mFC5kCTvpzU7q5JJMEnfn6plU2sNegVKx2yMA2W13ex+R4lZlM2+Efeo2SII1tHulJKSopSydt7m1PErMHLi9gtn6TcD4vZ9W0mnlqi+mQ3/wDEuXi/op7ca6q8PPG4Ry3krrGLoCrTcwiQ9paZ0hwhcjbvJs6cT5vdhJcZdDtmwXEEQ05m+p1WliGRTA1cAMzZ4Wbi3O6k7TwDxw1JNXM/hEi7XFpBPLdBrxY1G52nUyQ6QDJDRpe0FRKVnny+5SoPaCXOMNggkSYsPJ1vZT0MVUcBlf8As72JLo6umQPgpG0GN84AaTGUjmQ64NpA9ipsVQaDma4P5OeRGUbhoFyNL9UnJMVoqsol7DmY25gEHKG3FzNtDNlXq0RRp5gSTm4oBgQC6QJuJaL29E/HGCT4hfy5TbmdYm0bap9aq7wXGJkC5ub29wqWK+4LB0f6NKZdQbUIjOXE+s3+d/iugDReM+i7DkYKmTuMw9NPwXp+2cYKNF9Q/ZGnMkwB7kBQ/Smz0Y4icv8ApLx5q4mnTaYbTvJ8pd1PpZeNqYktqOG7jaRzAkfNafaFVz3PqEZi+c2WeZi1gSBA9IEqu7EBzHENu0NkEzuAbagwiHBwSlulkbh6OcNIIB0dsItcD1PySqubALpMTlGaLmRcbFRsYGsi7s0EW1ni+I8o9QU3J4g4TBbAgj7IzGfaU6yQMZLs3Q/doJSo6wYaIuYmNvjeEHvJJiJAFzY6WmNOSmkObDgZMS6IkDQX1VcDswWAZhPp7iE0ljT9okciGj8VM1jSCQTaI/GeUaqtU1sL7dV28s6eWP4XGcuX3LT68k2rTymD/wAfHdMiN9deSTjIHS35J0A4OhT4Zoc4NjW0gXHL7lWaDqQtWjTDhYZCTsZEARaN1E3RMsDcJVfhcQHgxB1B5wf18V3/ALn9ruxFBr3ek9QuDYylLG+QAQLyHaan7ME/eNV2f6LGO+oUi5uWZI5kTYn4Ln1c1I20ZWih9InYMPGMp+GJ4aoqeWdqkc7R7Ln319gfmaQJiOFpbMw6CbxMR8F3TtnADEYerQOlRjm/Egx81wTEdmOdUpU2zIDhUIHkLTLr8gZ62HNZ7IvLMdfTV2W8dXNT+7kzuMgAmLjLMadANuqpYizeInJmIJsM0ExlgQDHRRsqPqeQsDGlsZiZJjzxtI9lcdiGNptpgBxeTw6hhmdT122RW3COf7DMfgz+zfTvTyZXcWaHXkEfqVMcS2phnUKzGtqEE0XC1xFiNpExzVLEUnUxAMtkSMvASTyO4jXmrfZlBpqUmNdmitTJ9JcfeTsmsrJcVbO293MEKOHpUx9lgHxheb+kHtAtNOiRZwLzsOEgC/qZ9l7DCu4R6fgvK/SP2fUfQFalTFR1OQWxfK+xcOcX91nJbkd2ovQ0jnhqBznNsLZgbQwAR6i+n8lmmg5jS+o4ZoIIiQQREkaESVexWFIaxj3WJnKNGkEcRItOqp44cMOGtzaZJMabCCJRHFI87hjMofYvvwwBoJIbb2aeQVcVHw7+EjmYAJuOW/spqOHygOaZM26XiJ6RNlLUqQ1+kucIMXgXLhGkzF+quwKZqAmSA3clp0ibn2TqlDOJzctddOXJV2jzRH93Q859/bZSYKlF3G+nUjnA6qmh0Z9OkcoN+I5Y00jU+pVesCNP1CnGKiAZgnr8T8VUdV/hsdpK61dnQrsQEzePz/FWWtaWnhDZ0udRqT6X+KhDmkaQRuPylXmMztM6NECYFwZPqClJibFR7OPhl3mMkCDMQJmOSs0wR5RxEBxA2DvMOcqLDvAIt9m2tzsfirNJ7dGjic1sm+bNbMB8R6+6wk37mcm2bnd7u4cZXFIyKbQ01NmkTOUAc9uULtlJoptaxogCGgcgAfyXk/ov7NdSwxq1A4F5zcYh2UWBcNtNF6R9fNWDBcNbnkfxcIHyJWTs7tGFRLrqwaC5xgCSTyAXFsdiWte9v2nOdUfq0taZc2mTEEaSOcL1f0k9430qlHDUxZ0PqdQCYZ6Wn1AC8ZSq5A/yy9rZLmzAY4gu6ul33clE/Y5uolboxafaFQjw3tDWBujGtDjB+0dvVQdnvsBksJPmiZ110V/E0W3yucJtc8TrGxA2gSZ3Sp1WhgAaZ6R5hpEaLRyxhHPaSF9Zbnc59NpAAaGyTMaEHeA3UDbqo8PiWteyvTBHEHZdwWu4vXQn4p/aGGaKZfI8TOGxPFJaSZ1t6clWzgNGUaDTSTE7WQqrBSZ3rsLGCq3M0gtMFpG4Kuvrw7KdDuuc/RBinEVacnKCHNBvlDpkAbcQPzXqsbhsTUxT2wPAblIMxmJaJaNzB9FGo1BZPS02msmR307sgNdi6ByBjHF9MWabGHNjywTJG65zjGmPNBaLiSXGeKxJuCBPuu5HDuq0alJ4ALmuaBY8JBAJHzXGKVOQ/NAfSdkLSIEGQYnb7r7KE1W5cHF1MVF2jOMFrGutqd4aL8UCNDJtyVc0XEuDW+Ua5p1i4lGqDSMkCMwg3OUXkgbKR+OGaLNkCTtMHXoeS1Sa4MOCuxwiCC28G8jnfmnvcPKHZQOU6mJjoY580/E0AzK8w6ZmDLZAAGuon71TFVznZyTMawN9tfkqSvI67GfWdERP6H/KFVtmnWBf4EhTvpiA/XaCPtenRT9nYZ/iU4EnjPIA5S7X4Erq3JG9oq0Ozy+SIad2udf22nqtUU9NIHCAI4idT6T+CuMwjGsaxvEXjO42zCWjL5rOAk2mZUbGspiQQXC+Uty3+0Yv+QXPPUcmYynZRxWHDKjQ2IsHOOh1JiPiLclv92+8OFwVYOqYcvaXSHAy6mDuBMO2MRrosrC1BUeAQLeU5ZiZ0LdhIMELGx9T9o6DIbAbBkWi49v1CpR34Zccs+meyu0qVdniUXtqMOo5dCDcFWPCAMsaAYALYAkDT2XzR2T3lxGGfnouLHbwbHo5uhC6t3U+lTD1y2lix4FQ6P8A+k4+v2Cetll4Wpp8ZR1xlR6rvV3XZjaJEBlYSabzqDBs7m2/4rkeLwNajFCtTyOZLZJsZId/mFrHoF3anVsCDINweY6HdZ3bvYlDGMy1BDx5XxxNnbq07j7kbo6ixyZasFLK5OJYarSLCyoc1RxgEgADWA6DLvTbmoKtZznnKHSXZQ0aMAEmALB0TfkOq9J2p3GxtBznABzP79PZoGhb5h6KjgOyXgcNzEQNZyxwjnKiUlp8nI04umZeP48rwCNAWnUvBy5oHMQfiUezexa2Ic6nQY55k5jo1sjd2gXu+7f0fkZamJJFj+yBkxJ87ttdBp0Xo+1+28D2XRDXZWADgo0xxO/y/i5Z+NnbBWbQ0nyyv3J7pfUWue+pL3AZ4MU2xyJu7XUwqXeHv7TY7wcLD3k5TVd/ZMnU/wAUey5j3w+kLE40ljSaNDam03dH9932vTReeOLrOjiMmAABHyAWq6OcvVM6E6O2s710KLGspuOIxDiAXmWhzidS4+VvTYLyPeFgbi67iW5XluYNkgus6R01uvLdnUagyuqVDBIEeaJix5a/o2WuMaS3PqQ6LQJyl0F0jkplptYRhr6m7BT7SBnh1md/KYgD+H8yqOK1u2B02+EKavin1HZcxF7CdQdTPtCrOc1xhoLtYBJmdfj8FtCLSMoo0a72hoBdqTlDgXCABpsP5KLB0adQkBzWxJvvPPcxHpdV3YlwZDSbEiBPIGRm3VQB2adefP4hVGAlEtjB+JFNoHCeN0+WNjz3U7sQ2m/IM8mQ42tMglnwMbaqz2phHUsosJBzN80OG3tueazn4ouuBwkEi8kEHnsQYtyQvVlcFLJpksBO+uUQQ0DSHR5Tp0VdrbEPgSLk3i4k6zG3WUuznUywHMZLgDmFo4sxt8J9Qq2Ig5TlsMwsTNiDEwecWtbooUck0GtWZSc8kEkTl6z5TOkbrEfBvp7q3j6pMh0yLXFwBMDTkqWYeq6tONI3iqGOCjKnvJUWVbo0R6bun35xeBIax3iUd6LzLfVh1YfS3Rdm7q9+MJjwGscadbek+zvVh0ePS/RfORCTXEEEEgjQg3HUELDU6aE8+5SPrem8ix91m4sYehmrvDKU6u0meXr01XCqP0hYo4U4Ss972m3iBwFQt/7bnFpkddVg4rteo+mKILhTBmC9zi4jQuc46CbAQFzz6Wc47ZMGzofe/wClVxLqOAaWDQ1nAZj/APW3b1PsuX4mu+o4vqOc9x1c4kuPqSmhv6/mpaFAvnKJi5/XxXTp6UNKNIlsbToTJ5a+8K5hKRa8HPxCDLbwL6H9QPZODSIBbEsyAzYkEgk/JOa7KPCMXBJ0Jk+Vs7Dn6ocmzNyNVmIBDXCwN8ogxHTa5BTa72kMLnEtFiBuQYsNzJ35lHDUeEG1hBMCSYkSOhVs4cuY0MaMziSJ6WORnMx9+q5HtswfJmVsUH1LNMA2+Uku56J1NgDc5aLOmZ3AtEX0vFtLp+Hw8Ne4NLnE5WtgkyeJzhB2A1VSpiWtkOzTJEzsRYEEfdy5rVK+Cq7E+Df4mXa+XLvuT1IvrKgq044jPIdY5O5JjhTEOYcrheY4SJEOHKFbosL3gPdYN4ToNb/A3+KVVkVVk1MRjq2IaAWhh0kCnLid73Fibeq86KeUFmeBpeIG2x5RdW/r5FSnmLXQ4OfZreQMxHVWu1KVNrjwgbiNJBMQeQSXodAvSR4Ds0GBmAJ8sXBEjY67q8GsDBmcC0Aklrg2xOxN8xO2uqy6TXmsSOJsNkzYWbJ9J/mqnauPz/s7AMdoAAHOsC4xqbJ+G5S5KcG2VcWcxOWw63PxUBACe6+lkCxdKVGqwNaNZTZT5TI5qkUCEi1ONM26pEJ2Fga1NITmlPpCXBFisDGk2HL7rr0WDDGtApvJd5pGskCQRF4v8FFh+zzTYKpb5gC2+gMbDXl8UhlDQDw5pvygxA5XXLqS3cGU5WPFBpBzCCLxFxB8x5hVRQaX8Rg32IkQTGYi5i3srtV7mtEudIu1ogAAG+g1Ik25FUnuktLTOgM6G5ggbXtCmNkqy/QzZnZQNT04i25jY5Sfl0U/aFK8tcA7hLToRpv6xoNkym9pdm6SWgTciASRsIA2TsrCxpLc0TLRObzG06aHnAWT5IfIytVqua4h2WTFQNgZriXy2CJ3/KyzaeDPkcQBeN55G+o6K/SxcOALXNjRjCDlA2JJva87ynVqVM1MoBkjMDrBkWJJ+FuYutNzWB7mU8K3LFMiCBOsxBnX/lRv4HkiXAgkQbQSbj1hXgYzl83aWiDtAni0BI+Sr4bBOqEBkZokCDIZJ3iNZ+Saa5Y0+4e3cPlOV8CBLovJmLcxCLcZUqBh8PxHsYGz9kCYDjbURF1oYrtCi9oaSzhiCS4E6SC2OKb6eqx2VwBd5tZoablsumSNCbe55IhbjTQ421knxTgylYAGpAzOJBGXzAbZZi+hWdSwYF89N/8AhdMetgga3iFz6hE2DWgWaBMBo5DT70sYGCA1+chrSSNM7tQOjR81tFVgtL2IdRlkZhf1A/H71D80Y6fM2Rn5rSqLqh4ZDL8zf02Ch32UsiY2jX70x6ENMfWtAmbXTALwd/l1QaU61j+gjgXAnUyDB2Mf8FanZOEIPiOaSBZgiziTlPsJKgw3hNdd8t5kGJidI5wB6qTEYinwta6Q0kgxHvyWcm3hEyb4Reqy0U2DNAe61zwyDMc9R1Rq4clzi5pi4IjSSDm9SFQpYlj2kVHQ4AZbTpoFPQx1MZMzrg5TIM5Njbkb87BY7WZUSUmBxFOYFxJ0JEwByh23VRyRDQ0ZpsDEWzGZ9TMjkEcVjKfiWc0tMOJAcCHanUCE2rjKZHmGZsFsBw0+ybJ00Omg1cZ+1JAi7SG/wkcTT8Z9Fo4bE0wWAwGglp5ZHAG8a6j2WXVrUXOzB22hBufa3qhiMTTcy/mHKRN+Zsk47vYGrNbGYbKCGcTSdeTNbDYQPiqjqoJIDdQPtDYxGnM6So29rQ2M1oAIyjiANw4xcnVHEY7DktOU8iAXNNrdRcH5KVFrkmmS4qpmYZa4Bl4OzSQABAgyZ+al7LcG5ok1HBoYRmDcsBxvzFhCgq46gWBrczTqQTMnlMWAP6uoaOPYyIIO+9pA6c7I2vbwFGY9MT6iZK6jZAcwxMGNjFrcimroVXsx2J7O7Jw7SAauIrNnlO/WACocT3Bp/WMLTpVnmjiHVmZntaHh9AkOa0CxzRw/NJTRe1nhWMJmATFzAJgczyTF0nux2dQo1O0qYqVfCGCGcvp5a1Ml/E0ssC5vMWK8h3z7Ebg8VUw7Hl7Q1rmucAHQ9ocJA5ShSt0DjRlfV3iZY4ZRJlpsOZ5BNfTIMOBB5EEH2K7w3AtxOHqOPmx2EotZ1NOiXO9i5eRrd36HaPaOMDqlYOFc0mCnTzMY2kzJnq1CIDZZlgXuoWrY9hzQ0nQDlMHQwYPod02F0ru5gA09lGrWqOYcRWDacMyMe10CLTBOsk9FUwfYGBxmPxdM1MS0NfWqFwbSytawk1C4nYPJDQNoV7hbTwTqTgA4tIB0MGDGsHdB9NwAJaQCJaSCARzB3C6XV7FZW7GoVS54o4cYt8tAL3E1S2mIiwvJOwBVbC92m4kYJlbEViz+j6ldoAZ+zyOZ+zYIEtudb6I3htOdlCF6Dvr2JTwddlOk572Po06oL4zDPNjFtlgBNOyaEEQEQEUwAEUEJSAfKYShKSKFQiUQgkmM6LU+i3En/rUv/P8AJMP0V4n/AL1H2euuuKavkn+sdQvdfB6Hl4Hma3dx9NvZ7cMWhuDeajvEcSXucAHAECwu75I9r92vFq4YA/sKL61QjM5tUvrOLszXMjLltHNelTVn9V6juvgrwYGFjOxKlR2IJeD4uDbhg9w43OBk1KmUAfALz/e7uFVxmKdiG1WMa5rBBBJ4WBpv8F75CUL9W6lO7XwJ6EDI7I7Mq0R2eC9pGEpvY+AePM3KMvKAN0zu72IcOP2j8zvrVTEywlod4geIqA+aM5jqAtpIpP8AVOo7r4H4MTy1Huw9owQFRp+q1qlU2PGKj8wA5EDc7q3h+6eGb9dH7QNxbgXFrgHhpOZzA4gwC8utyMLdSR9V6jv/AEHgxMLsvsF1LDMwhqTTFPE03iPMK7iWHlLbSd780zs7u86n9XGcHwsDUwhseJzy3jHIDLovQII+q9T3XwHgxPDd6+4T8ZUpvbWYzJQp0SC0mTTBkyDvOixh9FFX95p/7bvzXU5QVL9X6lLlfAvLwOXf1U1f3qn/ALbvzTT9FFX96p/7bvzXVEE/rHU918C8vA5X/VRV/eqf+2780f6qKv7zT/23fmuqJJfWOq7r4Dy8DlY+ier+80/9DvzS/qnrfvNP/Q7811RJP6x1XdfAeXgcqP0T1v3mn/od+aQ+iet+80/9DvzXVUUfWOp7r4Dy8CR6anOTV5sjYRTUUFAxJJJIASCKCYARSKCACgkkgBJIpIACSSRSAKCSKAEEpSSQAUQmohMCR6anOTFTA82O1cuKxbKtYtpUqdFzBLWwX+JmgkX0bZHvLiK2HwzS2q7N49JmYhuYsqVQ2HWicpiw2TqHZ7vreLfUpE06tOixp4TmyCoHWmR5gh3nw1bEYcNZSdmGIpOyktB8OnVa4uMmNBOsr1I+H4sO3pviuP8AtmeaPQxChxdXIxzhcgWHNxs0e5CY7EPL2tFN2U5i5xywABYRMyT02KZjqRe6m3iDAS9xBi7RwtmZ1M/5QvPjp1NbuOSm8FXut2g7EYZjqlqjS6lWGkVWOLX/ADErzuA7YxD6LHU6hqYj64+mafC4eA2q9pLwBwNDBIda8aytjsbBVKGLxMMd4FUtqhxcDFbSoIJmDAM+qysL2LiW4anlZlrUsa+vEt4qT6lTM2QYu18weUL1NNaUZSeKdNce6eDN2zS741qtDC4mvTqva5rWmmBGVt2gmIuSSdVfxbHsp1Xio6PClskS17WuMi29vZVe+GEqYjBVaVJhL3gANlojjBuSYFgtHGsc6g9oaczqZAFpktIjWNVyqa8OF1+53+MFVlmL2DjvHw+G/wDkHx30WVnw5pmCzOHs2BzRtqtjtmoW0KrmkhzabnAjUENJCzuxaFSjhMOw0Sa1OiymYywPLm4puOEH4LS7ZpOdQqsYJLqbmgWuXAgXPqjW2+Mq43fbv/4NcGRSxFb+j6eJbULqooMrODoLKhyBzmuEWm8ERCZ2t2uXU8DWpvLGV6tPNcAeHUYXQSdNrqSlg6/1CnhQzLUNBlJznFuVnAGudYnMReI3iYR7T7IcG4KnRYXMoVaZOlqdNhbvqdFsvD326vdKvxX+onJpYCo17nPp1XPYJYRmDm52kGWn4wVfVSkXeJApkNdmc9xi7+ECAD0Psra87W/d9jRBSQRWIwJIwkEAJFBEJoCRyai5NVSEgJBTYWjncGqJzYJB2/BU9OSgptYYWroBQlW6NFppucQZbG+qa2gHMLxYt1Go+C38pNpVWVf8E70VwgrYot8LPF5jWybUw48PONjBBv7FD6Oe201xf8BvRVlJWsFQa4OmeFs6qFjmzdtt7lT5f0xk2shuI0FZo02F+V2km87CfyTcXh8jo2NweYRLppqHiLi6DcrohQUj4gW1nfqQp6lFoptfBlx52RDp3K88KxuVFVJT0KTX2Fnbbg9OijYziAI3g+6nwJYfs3VhuGIqxjKbWPLQLCNzuo6mWAQPUT+tk59Nsbi2rQKVkRRCtYik1rWEA8Qkieg0TcXhw3KRo4SOYV6nSSgm8Oqv+RKaZXRBQRXKWPempzk0BVVsRNSJaA4DU/Jv81L2mzizDRwBUFexAB0AFj7n3Vlzg6kGkjMDa+y9KKUtOWl2Sa/KM83YML/Y1J5hQurgMLGzfUnU/BS0SBTe0kAnQSqRUa+rKGnBR5218hFW3ZfZHgGZ82yixBIY0DyHTqeqeHDwcsic0xOyaKgdSyWBDpE7j9FdEmpQ2XnZj83wSlm/uO7M0qf4VW4cpiZkaxop8C8ND5IEiBfdVm0p3b/qCxk2tGCX3/gpL1MNDX4O/wDUq3h3Cqzwz5hdp/BVg0BxgiBInnLY+9RscWmRqFnp6ng0pZTtMcluDUEAA9f/AGKtV/7Cn6n8VFjaweQ4bi/rJlSVXA0mNDmyCSRPqtYKKeqovG2l/RL9iHCHjb/iH3qbG/23xb+Cjw7msOYmSNAOfU7KNr5dmJGsmfVZ6clDSjpvlyT/AAkN5dlvHZfG4p+zOnRUqmp9T96sY4hzy4ERbfoon0wGi4JJ2O0c0+qTnOSVVd2EMJFvFZclLNPl/AaqDHF2aHRYcMaQnYx4LKYBBLRB9gji6ge1pkSBBB1t+a6OpampxT9ov849yYYoqJBJILxjckcmpzk1NiGlJRNxDSS0GSHBpgHUjNHspYQ01yAkkhyQBSr7AFAowovFGYsniAzEdCYF/VVT7DJJTUUlIhBBMNUZgz7RBcB0BAJ9yEjVAcG7kEgdGxJ+YVbX2AkSSShTTGJJMfWAc1u7pgf4RJT0bX2EJFAHb9XSQMSKCUosByQQlEIQD3Jqc9MTYGeezeEtLzxPc4mNcz8xBvy4fT5ObgOGk3OeAy47vsQZva5J32V1IK3rTfuKkZFXs2oOIVC4zmAggZpeZJzWGZzD6MAVnC4AsnjcTlysJnh4WiYmCZGb1JV5JVLqJtUG1Gazsq7HZzw5f714IJJJduWs9jzKWI7NLnuf4hGa2mjeEZddgHR1cStJNKPHmshtM0dnPgDxTMXMeYmoHuOtp4m9Aeikw+BLahfnkQ4NbBhuaOZuABHxPNXkkPXn/kgoyafYxtmqFx4Q/UZwGumSHbvcX26DZS4zs5z3ZhUy2AiJsA6xMi2Yh3+ULSTUeYnd3/SCkVHYGcgzHKxoAbeJEQ4kG+gUFLstwEeKZh94+29xcH66iYA0haaSXjTQUZv9E385AtIvJuS7izTc5P8ASEG9kQSfENyJEGModOXXTKGN+B5laaKfmJ9xbTLd2TJ/tDGbMRBvxNOUHNbha1vpPNaiCSiepKfI6CgkksxhRQRCYD3Jqe5MKbBDZRQRUgFBJIpgJNRTSmAUkJSSAKSCAQA5BJJIApJIIAKSSSAEigkmAUQU1EIAlcmFPco3FVISAUkEQoGFJIJFMAIIymlN8AFo2Rawn9ck1hggqQPAEa2P3rbTjB/uJbYwsN+n4pGmfu+akLx7z/IJeKPuhX4el3FbI3NIQTnEQRMyUxYTUU8FIKSSCzGFGU1FOgCkggigHJIJBAE71EUkk5AgIhJJShkg0UTkkkxCCBQSQAEjukkn7AxBFuyCSgQ78ygkkmAUEkkxhSSSQADskkkmAUgkkkB//9k=" alt="El arte de aprender">
+        <div class="texto-info">
+            <h1>El Arte de Aprender</h1>
+            <p><strong>Autor:</strong> Josh Waitzkin</p>
+            <p><strong>Categoría:</strong> Educativo y Academico</p>
+            <p align="justify"><strong>Descripción:</strong> El arte de aprender es una obra de no ficción autobiográfica donde Josh Waitzkin, ex niño prodigio del ajedrez y campeón mundial de artes marciales, detalla los principios psicológicos que lo llevaron a la maestría en dos disciplinas totalmente opuestas. El autor explica que el éxito no depende del talento innato, sino de un método sistemático para manejar la derrota, construir resiliencia y alcanzar el "flujo" bajo presión. Es una guía práctica que transforma el proceso de aprendizaje en una habilidad técnica que cualquiera puede aplicar a su vida profesional o personal.</p>
+        </div>
+ </div>
+    <br>
+    <br>
+     <a href="https://share.google/50hFn1TtNxoog3Gpb" class="btn-volver"> Leer libro completo</a>
+</section>
+</body>
+</html>
